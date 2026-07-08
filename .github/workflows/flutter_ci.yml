@@ -1,0 +1,39 @@
+name: Flutter CI
+
+# Exécute l'analyse statique et les tests à chaque push et pull request,
+# afin de détecter les régressions avant toute fusion sur la branche
+# principale (préparation au déploiement).
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+jobs:
+  analyse-et-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.24.0'
+          channel: 'stable'
+
+      - name: Installer les dépendances
+        run: flutter pub get
+
+      - name: Vérifier le formatage du code
+        run: dart format --output=none --set-exit-if-changed .
+
+      - name: Analyse statique (flutter analyze)
+        run: flutter analyze
+
+      - name: Tests unitaires et de widgets
+        run: flutter test --coverage
+
+      - name: Publier le rapport de couverture
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage-report
+          path: coverage/lcov.info
