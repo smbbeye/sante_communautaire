@@ -13,8 +13,6 @@ class CentreService {
     return resultats.map(CentreSante.fromMap).toList();
   }
 
-  /// Retourne les centres triés du plus proche au plus éloigné par
-  /// rapport à une position donnée (latitude/longitude de l'utilisateur).
   Future<List<CentreSante>> obtenirTriesParDistance(
       double latitude, double longitude) async {
     final centres = await obtenirTous();

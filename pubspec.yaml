@@ -11,17 +11,17 @@ dependencies:
     sdk: flutter
   cupertino_icons: ^1.0.6
 
-  # Gestion d'état
+
   provider: ^6.1.2
 
-  # Base de données locale
+
   sqflite: ^2.3.3+1
   path: ^1.9.0
 
-  # Dates / formats
+
   intl: ^0.19.0
 
-  # Rappels (notifications locales) pour rendez-vous et médicaments
+
   flutter_local_notifications: ^17.2.2
 
 dev_dependencies:
@@ -30,7 +30,7 @@ dev_dependencies:
   integration_test:
     sdk: flutter
   flutter_lints: ^4.0.0
-  # Base de données en mémoire pour les tests unitaires (FFI, sans plateforme mobile)
+
   sqflite_common_ffi: ^2.3.3
 
 flutter:

@@ -2,8 +2,7 @@ import '../models/medicament.dart';
 import 'database_service.dart';
 import 'notification_service.dart';
 
-/// Service métier pour la gestion des rappels de médicaments : accès aux
-/// données + programmation des notifications locales associées.
+/// Service métier pour la gestion des rappels de médicaments
 class MedicamentService {
   final DatabaseService _db;
   final NotificationService _notifications;
@@ -56,8 +55,7 @@ class MedicamentService {
     return db.delete('medicaments', where: 'id = ?', whereArgs: [id]);
   }
 
-  /// Réinitialise le suivi journalier (à appeler une fois par jour, par
-  /// exemple au premier lancement de l'application après minuit).
+  /// Réinitialise le suivi journalier
   Future<void> reinitialiserSuiviJournalier() async {
     final db = await _db.database;
     await db.update('medicaments', {'prisAujourdHui': 0});

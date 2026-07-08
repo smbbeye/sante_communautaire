@@ -8,10 +8,7 @@ import '../widgets/app_bottom_nav.dart';
 import '../widgets/centre_tile.dart';
 
 /// Écran 4 — Liste des centres de santé les plus proches.
-///
-/// Volontairement présenté en liste (et non en carte interactive) afin de
-/// rester utilisable sur des téléphones sans GPS précis ou en cas de
-/// connectivité faible, conformément aux exigences non fonctionnelles.
+
 class CentresScreen extends StatefulWidget {
   const CentresScreen({super.key});
 

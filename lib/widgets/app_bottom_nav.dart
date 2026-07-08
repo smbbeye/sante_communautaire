@@ -2,11 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../navigation/app_router.dart';
 
-/// Barre de navigation basse partagée par les 5 écrans principaux.
-///
-/// Widget "bête" (stateless) : il ne connaît que l'index courant et se
-/// contente de déclencher la navigation ; il ne contient aucune logique
-/// métier, conformément à la séparation des responsabilités du modèle MVC.
+
 class AppBottomNav extends StatelessWidget {
   final int indexActif;
 

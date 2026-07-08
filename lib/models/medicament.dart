@@ -1,7 +1,4 @@
-/// Classe métier représentant un rappel de prise de médicament.
-///
-/// [heure] est stockée au format "HH:mm". [dureeJours] permet de calculer
-/// automatiquement la date de fin du traitement à partir de [dateDebut].
+
 class Medicament {
   final int? id;
   final String nom;

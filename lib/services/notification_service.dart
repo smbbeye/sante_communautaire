@@ -1,9 +1,6 @@
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 
-/// Service dédié à la programmation des notifications locales (rappels de
-/// médicaments et de rendez-vous). Isolé dans son propre service afin que
-/// la logique métier (MedicamentService, RendezVousService) n'ait pas à
-/// connaître le fonctionnement du plugin de notifications.
+
 class NotificationService {
   NotificationService._interne();
   static final NotificationService instance = NotificationService._interne();

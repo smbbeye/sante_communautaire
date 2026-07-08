@@ -1,12 +1,8 @@
 import 'package:path/path.dart';
 import 'package:sqflite/sqflite.dart';
 
-/// Service d'accès à la base de données locale SQLite (sqflite).
-///
-/// Implémenté en singleton : une seule connexion à la base est ouverte pour
-/// toute l'application, et réutilisée par les différents services métier.
-/// C'est la seule classe qui exécute du SQL — les autres services passent
-/// systématiquement par elle.
+/// Service d'accès à la base de données (sqflite).
+
 class DatabaseService {
   DatabaseService._interne();
   static final DatabaseService instance = DatabaseService._interne();

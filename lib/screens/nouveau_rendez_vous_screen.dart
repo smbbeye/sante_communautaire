@@ -7,7 +7,7 @@ import '../providers/centre_provider.dart';
 import '../providers/rendez_vous_provider.dart';
 
 /// Écran de création d'un rendez-vous, avec sélection du centre de santé,
-/// de la date/heure et saisie du motif.
+
 class NouveauRendezVousScreen extends StatefulWidget {
   const NouveauRendezVousScreen({super.key});
 

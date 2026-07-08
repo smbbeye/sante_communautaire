@@ -1,9 +1,6 @@
 import '../models/rendez_vous.dart';
 import 'database_service.dart';
 
-/// Service métier encapsulant toute la logique liée aux rendez-vous :
-/// accès à la base de données + règles de gestion (ex : détection des
-/// rendez-vous passés à basculer automatiquement en "terminé").
 class RendezVousService {
   final DatabaseService _db;
   RendezVousService({DatabaseService? databaseService})

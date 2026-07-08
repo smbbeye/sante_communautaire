@@ -4,10 +4,7 @@ import '../models/rendez_vous.dart';
 import '../services/rendez_vous_service.dart';
 
 /// Provider exposant l'état des rendez-vous aux écrans.
-///
-/// Un écran ne parle jamais directement à [RendezVousService] : il observe
-/// ce provider (via `context.watch` / `Consumer`) et appelle ses méthodes,
-/// qui se chargent d'appeler le service puis de notifier les widgets.
+
 class RendezVousProvider extends ChangeNotifier {
   final RendezVousService _service;
 

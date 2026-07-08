@@ -1,6 +1,6 @@
 import 'dart:math';
 
-/// Classe métier représentant un centre ou poste de santé.
+
 class CentreSante {
   final int? id;
   final String nom;
@@ -22,8 +22,7 @@ class CentreSante {
     required this.telephone,
   });
 
-  /// Distance approximative en kilomètres par rapport à une position
-  /// (formule de Haversine), utilisée pour trier les centres par proximité.
+
   double distanceKm(double lat, double lng) {
     const rTerre = 6371.0;
     final dLat = _radians(latitude - lat);

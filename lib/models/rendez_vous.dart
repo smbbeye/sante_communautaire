@@ -1,4 +1,4 @@
-/// Statut d'un rendez-vous médical.
+
 enum StatutRendezVous { aVenir, termine, annule }
 
 StatutRendezVous statutFromString(String value) {

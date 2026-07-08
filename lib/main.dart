@@ -17,9 +17,6 @@ Future<void> main() async {
   runApp(const SanteCommunautaireApp());
 }
 
-/// Racine de l'application : déclare les Providers (gestion d'état) au
-/// sommet de l'arbre de widgets, afin qu'ils soient accessibles depuis
-/// n'importe quel écran via `context.watch` / `context.read`.
 class SanteCommunautaireApp extends StatelessWidget {
   const SanteCommunautaireApp({super.key});
 

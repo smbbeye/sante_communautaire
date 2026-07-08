@@ -3,9 +3,7 @@ import 'package:flutter/material.dart';
 import '../models/conseil_sante.dart';
 import '../utils/app_theme.dart';
 
-/// Affiche une fiche de conseil de santé sous forme de carte.
-/// Widget "présentation pure" : il reçoit ses données en paramètre et ne
-/// fait aucun accès aux données lui-même.
+
 class ConseilCard extends StatelessWidget {
   final ConseilSante conseil;
   final VoidCallback onTap;

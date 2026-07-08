@@ -14,8 +14,7 @@ import '../screens/rendez_vous_detail_screen.dart';
 import '../screens/rendez_vous_screen.dart';
 import '../models/centre_sante.dart';
 
-/// Centralise tous les noms de routes de l'application : évite les chaînes
-/// de caractères éparpillées dans les écrans et facilite la maintenance.
+
 class AppRoutes {
   static const accueil = '/';
   static const rendezVous = '/rendez-vous';
@@ -29,8 +28,7 @@ class AppRoutes {
   static const detailConseil = '/conseils/detail';
 }
 
-/// Génère les routes de l'application à partir de [RouteSettings], en
-/// transmettant les arguments typés attendus par chaque écran de détail.
+
 class AppRouter {
   static Route<dynamic> genererRoute(RouteSettings settings) {
     switch (settings.name) {

@@ -1,4 +1,4 @@
-/// Classe métier représentant une fiche de conseil de santé.
+
 class ConseilSante {
   final int? id;
   final String titre;

@@ -1,4 +1,4 @@
-/// Rôle de l'utilisateur dans l'application.
+
 enum RoleUtilisateur { patient, agentSante, famille }
 
 RoleUtilisateur roleFromString(String value) {
@@ -8,8 +8,6 @@ RoleUtilisateur roleFromString(String value) {
   );
 }
 
-/// Classe métier représentant un utilisateur (patient, agent de santé ou
-/// membre d'une famille) de l'application.
 class Utilisateur {
   final int? id;
   final String nom;

@@ -4,9 +4,7 @@ import 'centre_service.dart';
 import 'conseil_service.dart';
 import 'database_service.dart';
 
-/// Insère un jeu de données minimal au tout premier lancement, afin que
-/// l'application ne soit pas vide (conseils de santé et centres de santé).
-/// Les rendez-vous et rappels, eux, sont créés par l'utilisateur.
+
 class DonneesDemoService {
   static Future<void> initialiserSiNecessaire() async {
     final db = await DatabaseService.instance.database;

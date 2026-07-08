@@ -3,13 +3,11 @@ import 'package:flutter/foundation.dart';
 import '../models/centre_sante.dart';
 import '../services/centre_service.dart';
 
-/// Position par défaut utilisée tant que la géolocalisation réelle n'est
-/// pas branchée (ex : centre de Dakar). Permet de trier les centres par
-/// proximité même sans permission GPS.
+
 const double _latitudeParDefaut = 14.6928;
 const double _longitudeParDefaut = -17.4467;
 
-/// Provider exposant l'état de la recherche de centres de santé.
+
 class CentreProvider extends ChangeNotifier {
   final CentreService _service;
 
